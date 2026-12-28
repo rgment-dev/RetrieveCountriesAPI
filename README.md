@@ -1,6 +1,6 @@
 # RetrieveCountriesAPI
 
-[![Patrocina a rgdevment](https://img.shields.io/badge/Sponsor-rgdevment-blue?logo=github)](https://github.com/sponsors/rgdevment)
+[![Patrocina a rgdevment](https://img.shields.io/badge/Sponsor-rgdevment-blue?logo=github)](https://github.com/sponsors/rgment-dev)
 [![Estado de la compilación](https://github.com/rgdevment/RetrieveCountriesAPI/actions/workflows/main.yml/badge.svg)](https://github.com/rgdevment/RetrieveCountriesAPI/actions/workflows/main.yml)
 [![Cobertura](https://rgdevment.github.io/RetrieveCountriesAPI/badges/jacoco.svg)](https://rgdevment.github.io/RetrieveCountriesAPI)
 [![Estado de la calidad](https://sonarcloud.io/api/project_badges/measure?project=rgdevment_RetrieveCountriesAPI&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=rgdevment_RetrieveCountriesAPI)
@@ -88,7 +88,7 @@ Las donaciones se destinarán exclusivamente a cubrir los costos de infraestruct
 
 ¡Cualquier aporte es bienvenido y ayudará a mantener el servicio activo y disponible para todos!
 
-Considera [ser un patrocinador](https://github.com/sponsors/rgdevment). ¡Gracias por tu apoyo!
+Considera [ser un patrocinador](https://github.com/sponsors/rgment-dev). ¡Gracias por tu apoyo!
 
 ## Licencia
 
